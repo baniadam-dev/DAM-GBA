@@ -1,0 +1,122 @@
+<resources>
+    <string name="app_name">DAM GBA</string>
+    <string name="tagline_console">32-BIT HANDHELD EMULATOR</string>
+    <string name="rom_count_singular">%1$d ROM</string>
+    <string name="rom_count_plural">%1$d ROMS</string>
+    <string name="hero_title">Local Cartridge Deck</string>
+    <string name="hero_subtitle">Load .gba or .zip ROM files from device storage</string>
+    <string name="action_import_rom">Import ROM</string>
+    <string name="action_scan_folder">Scan Folder</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_back">Back</string>
+    <string name="action_play">Play</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_reset">Reset Console</string>
+    <string name="action_exit_library">Exit to Library</string>
+    <string name="action_quick_save">Quick Save</string>
+    <string name="action_quick_load">Quick Load</string>
+    <string name="action_clear_search">Clear search</string>
+    <string name="action_favorite_rom">Favorite %1$s</string>
+    <string name="action_delete_rom">Delete %1$s</string>
+    <string name="search_roms_hint">Search ROMs by title or code…</string>
+    <string name="filter_all">All ROMs</string>
+    <string name="filter_favorites">Favorites</string>
+    <string name="empty_library_title">No GBA ROMs Found</string>
+    <string name="empty_library_subtitle">Import a local .gba or .zip ROM file, or scan your ROM folder to start playing.</string>
+    <string name="save_states_title">Save States</string>
+    <string name="settings_title">Console Settings</string>
+    <string name="builtin_demo_badge">PLAYABLE DEMO</string>
+    <string name="played_duration">Played %1$s</string>
+
+    <!-- Emulator UI -->
+    <string name="status_paused">PAUSED</string>
+    <string name="status_fps">%1$d FPS</string>
+    <string name="cd_fast_forward">Fast forward</string>
+    <string name="cd_toggle_audio">Toggle audio</string>
+    <string name="cd_open_menu">Open pause menu</string>
+    <string name="slot_label">Slot %1$d</string>
+    <string name="slot_empty">Empty slot</string>
+    <string name="slot_save">Save</string>
+    <string name="slot_load">Load</string>
+    <string name="slot_delete_cd">Delete slot %1$d</string>
+
+    <!-- Settings: Theme & Language -->
+    <string name="settings_section_appearance">Appearance &amp; Theme</string>
+    <string name="settings_theme_mode">Theme Mode</string>
+    <string name="theme_mode_system">System</string>
+    <string name="theme_mode_dark">Dark</string>
+    <string name="theme_mode_light">Light</string>
+    <string name="settings_console_palette">Console Palette</string>
+    <string name="palette_indigo">Indigo</string>
+    <string name="palette_spice">Spice</string>
+    <string name="palette_emerald">Emerald</string>
+    <string name="palette_crimson">Crimson</string>
+    <string name="settings_section_language">Language</string>
+    <string name="settings_language_desc">Choose app display language (English or Indonesian)</string>
+    <string name="lang_english">English</string>
+    <string name="lang_indonesian">Bahasa Indonesia</string>
+
+    <!-- Settings: Video, Audio, Touch, Speed, About -->
+    <string name="settings_section_video_audio">Video &amp; Audio</string>
+    <string name="setting_audio_title">GBA Audio Output</string>
+    <string name="setting_audio_desc">Enable DirectSound stereo PCM playback</string>
+    <string name="setting_lcd_title">LCD Pixel Grid Filter</string>
+    <string name="setting_lcd_desc">Render authentic GBA scanline grid overlay</string>
+    <string name="setting_fps_title">Show FPS Counter</string>
+    <string name="setting_fps_desc">Display live frame rate on console bezel</string>
+
+    <string name="settings_section_touch">Touch Gamepad</string>
+    <string name="setting_haptics_title">Haptic Button Feedback</string>
+    <string name="setting_haptics_desc">Subtle tactile vibration on button press</string>
+    <string name="setting_opacity_title">Controller Opacity</string>
+    <string name="setting_scale_title">Button Size Scale</string>
+
+    <string name="settings_section_speed">Emulation Speed</string>
+    <string name="setting_ff_title">Fast-Forward Multiplier</string>
+
+    <string name="settings_section_about">About DAM GBA</string>
+    <string name="about_dam_gba_desc">DAM GBA features a pure-Kotlin ARM7TDMI CPU, HLE BIOS, scanline PPU (Modes 0–5 &amp; OAM), SRAM/Flash saving, compressed save states, and Storage Access Framework ROM loading (.gba / .zip).</string>
+    <string name="about_open_page">View About &amp; Credits</string>
+    <string name="about_title">About DAM GBA</string>
+    <string name="about_cd_open">Open About page</string>
+    <string name="about_version_badge">Version %1$s</string>
+    <string name="about_section_creators">Built By</string>
+    <string name="about_creators_note">Crafted together to bring smooth, nostalgic 32-bit handheld gaming to Android devices with modern design and local ROM control.</string>
+    <string name="about_creator_owner_name">BANI ADAM</string>
+    <string name="about_creator_owner_role">Creator &amp; Lead Developer</string>
+    <string name="about_creator_ai_name">Gemini AI Assistant</string>
+    <string name="about_creator_ai_role">AI Engineering Partner</string>
+    <string name="about_section_highlights">Core Capabilities</string>
+    <string name="about_feature_cpu_title">ARM7TDMI CPU Core</string>
+    <string name="about_feature_cpu_desc">Pure-Kotlin 32-bit ARM &amp; 16-bit Thumb interpreter with HLE BIOS</string>
+    <string name="about_feature_ppu_title">Scanline PPU Engine</string>
+    <string name="about_feature_ppu_desc">Modes 0–5, tiled &amp; affine backgrounds, OAM sprites, and blending</string>
+    <string name="about_feature_audio_title">Stereo GBA Audio</string>
+    <string name="about_feature_audio_desc">DirectSound DMA FIFO A/B and PSG Channels 1–4 playback</string>
+    <string name="about_feature_storage_title">Saves &amp; Local ROMs</string>
+    <string name="about_feature_storage_desc">SRAM/Flash backup, save states, and local .gba / .zip loading</string>
+    <string name="about_feature_controls_title">Adaptive Gamepad &amp; Themes</string>
+    <string name="about_feature_controls_desc">Classic cross D-Pad, haptic feedback, light/dark contrast, and dual language</string>
+    <string name="about_section_notice">Notice</string>
+    <string name="about_disclaimer">DAM GBA is an independent emulator application and does not include commercial game ROMs. Load only local ROM files that you own.</string>
+    <string name="about_copyright">Copyright © %1$d DAM GBA</string>
+    <string name="about_copyright_owners">Created by BANI ADAM &amp; Gemini AI Assistant</string>
+    <string name="about_all_rights">All rights reserved.</string>
+
+    <!-- Toast / Snackbar messages -->
+    <string name="msg_imported_one">Imported %1$s</string>
+    <string name="msg_imported_many">Imported %1$d GBA ROMs</string>
+    <string name="msg_import_failed">Failed to import ROM</string>
+    <string name="msg_folder_imported">Imported %1$d ROM(s) from folder</string>
+    <string name="msg_folder_empty">No .gba or .zip ROMs found in folder</string>
+    <string name="msg_folder_failed">Folder scan failed</string>
+    <string name="msg_removed_rom">Removed %1$s</string>
+    <string name="msg_rom_read_error">ROM file could not be read.</string>
+    <string name="msg_console_reset">%1$s reset</string>
+    <string name="msg_state_saved">Saved state to Slot %1$d</string>
+    <string name="msg_state_empty">Slot %1$d is empty</string>
+    <string name="msg_state_loaded">Loaded state from Slot %1$d</string>
+    <string name="msg_state_load_failed">Failed to load Slot %1$d</string>
+    <string name="msg_state_cleared">Cleared Slot %1$d</string>
+</resources>

@@ -1,0 +1,122 @@
+<resources>
+    <string name="app_name">DAM GBA</string>
+    <string name="tagline_console">EMULATOR HANDHELD 32-BIT</string>
+    <string name="rom_count_singular">%1$d ROM</string>
+    <string name="rom_count_plural">%1$d ROM</string>
+    <string name="hero_title">Dek Kartrid Lokal</string>
+    <string name="hero_subtitle">Muat file ROM .gba atau .zip dari penyimpanan perangkat</string>
+    <string name="action_import_rom">Impor ROM</string>
+    <string name="action_scan_folder">Pindai Folder</string>
+    <string name="action_settings">Pengaturan</string>
+    <string name="action_back">Kembali</string>
+    <string name="action_play">Mainkan</string>
+    <string name="action_pause">Jeda</string>
+    <string name="action_resume">Lanjutkan</string>
+    <string name="action_reset">Reset Konsol</string>
+    <string name="action_exit_library">Keluar ke Pustaka</string>
+    <string name="action_quick_save">Simpan Cepat</string>
+    <string name="action_quick_load">Muat Cepat</string>
+    <string name="action_clear_search">Hapus pencarian</string>
+    <string name="action_favorite_rom">Favoritkan %1$s</string>
+    <string name="action_delete_rom">Hapus %1$s</string>
+    <string name="search_roms_hint">Cari ROM berdasarkan judul atau kode…</string>
+    <string name="filter_all">Semua ROM</string>
+    <string name="filter_favorites">Favorit</string>
+    <string name="empty_library_title">Tidak Ada ROM GBA</string>
+    <string name="empty_library_subtitle">Impor file ROM .gba atau .zip lokal, atau pindai folder ROM Anda untuk mulai bermain.</string>
+    <string name="save_states_title">Save State</string>
+    <string name="settings_title">Pengaturan Konsol</string>
+    <string name="builtin_demo_badge">DEMO BAWAAN</string>
+    <string name="played_duration">Dimainkan %1$s</string>
+
+    <!-- Emulator UI -->
+    <string name="status_paused">DIJEDA</string>
+    <string name="status_fps">%1$d FPS</string>
+    <string name="cd_fast_forward">Percepat</string>
+    <string name="cd_toggle_audio">Alihkan suara</string>
+    <string name="cd_open_menu">Buka menu jeda</string>
+    <string name="slot_label">Slot %1$d</string>
+    <string name="slot_empty">Slot kosong</string>
+    <string name="slot_save">Simpan</string>
+    <string name="slot_load">Muat</string>
+    <string name="slot_delete_cd">Hapus slot %1$d</string>
+
+    <!-- Settings: Theme & Language -->
+    <string name="settings_section_appearance">Tampilan &amp; Tema</string>
+    <string name="settings_theme_mode">Mode Tema</string>
+    <string name="theme_mode_system">Sistem</string>
+    <string name="theme_mode_dark">Gelap</string>
+    <string name="theme_mode_light">Terang</string>
+    <string name="settings_console_palette">Palet Konsol</string>
+    <string name="palette_indigo">Indigo</string>
+    <string name="palette_spice">Oranye</string>
+    <string name="palette_emerald">Zamrud</string>
+    <string name="palette_crimson">Kirmizi</string>
+    <string name="settings_section_language">Bahasa</string>
+    <string name="settings_language_desc">Pilih bahasa tampilan aplikasi (English atau Bahasa Indonesia)</string>
+    <string name="lang_english">English</string>
+    <string name="lang_indonesian">Bahasa Indonesia</string>
+
+    <!-- Settings: Video, Audio, Touch, Speed, About -->
+    <string name="settings_section_video_audio">Video &amp; Audio</string>
+    <string name="setting_audio_title">Keluaran Audio GBA</string>
+    <string name="setting_audio_desc">Aktifkan pemutaran PCM stereo DirectSound</string>
+    <string name="setting_lcd_title">Filter Kisi Piksel LCD</string>
+    <string name="setting_lcd_desc">Tampilkan overlay garis pindai LCD GBA autentik</string>
+    <string name="setting_fps_title">Tampilkan Penghitung FPS</string>
+    <string name="setting_fps_desc">Tampilkan laju bingkai langsung di bezel konsol</string>
+
+    <string name="settings_section_touch">Gamepad Sentuh</string>
+    <string name="setting_haptics_title">Umpan Balik Getar</string>
+    <string name="setting_haptics_desc">Getaran halus saat menekan tombol kontrol</string>
+    <string name="setting_opacity_title">Transparansi Kontrol</string>
+    <string name="setting_scale_title">Skala Ukuran Tombol</string>
+
+    <string name="settings_section_speed">Kecepatan Emulasi</string>
+    <string name="setting_ff_title">Pengganda Percepat</string>
+
+    <string name="settings_section_about">Tentang DAM GBA</string>
+    <string name="about_dam_gba_desc">DAM GBA memiliki CPU ARM7TDMI murni Kotlin, BIOS HLE, PPU scanline (Mode 0–5 &amp; OAM), penyimpanan SRAM/Flash, save state terkompresi, dan pemuatan ROM lokal (.gba / .zip).</string>
+    <string name="about_open_page">Lihat Tentang &amp; Kredit</string>
+    <string name="about_title">Tentang DAM GBA</string>
+    <string name="about_cd_open">Buka halaman Tentang</string>
+    <string name="about_version_badge">Versi %1$s</string>
+    <string name="about_section_creators">Dibangun Oleh</string>
+    <string name="about_creators_note">Dibangun bersama untuk menghadirkan pengalaman bermain handheld 32-bit yang halus dan bernostalgia di perangkat Android dengan desain modern dan kontrol ROM lokal.</string>
+    <string name="about_creator_owner_name">BANI ADAM</string>
+    <string name="about_creator_owner_role">Pencipta &amp; Pengembang Utama</string>
+    <string name="about_creator_ai_name">Asisten AI Gemini</string>
+    <string name="about_creator_ai_role">Mitra Rekayasa AI</string>
+    <string name="about_section_highlights">Fitur Utama</string>
+    <string name="about_feature_cpu_title">Inti CPU ARM7TDMI</string>
+    <string name="about_feature_cpu_desc">Interpreter ARM 32-bit &amp; Thumb 16-bit murni Kotlin dengan BIOS HLE</string>
+    <string name="about_feature_ppu_title">Mesin PPU Scanline</string>
+    <string name="about_feature_ppu_desc">Mode 0–5, latar ubin &amp; affine, sprite OAM, dan blending warna</string>
+    <string name="about_feature_audio_title">Audio GBA Stereo</string>
+    <string name="about_feature_audio_desc">Pemutaran DirectSound DMA FIFO A/B dan PSG Channel 1–4</string>
+    <string name="about_feature_storage_title">Simpanan &amp; ROM Lokal</string>
+    <string name="about_feature_storage_desc">Cadangan SRAM/Flash, save state, dan pemuatan file .gba / .zip</string>
+    <string name="about_feature_controls_title">Gamepad Adaptif &amp; Tema</string>
+    <string name="about_feature_controls_desc">D-Pad silang klasik, getar haptik, kontras terang/gelap, dan dua bahasa</string>
+    <string name="about_section_notice">Pemberitahuan</string>
+    <string name="about_disclaimer">DAM GBA adalah aplikasi emulator independen dan tidak menyertakan ROM game komersial. Muat hanya file ROM lokal yang Anda miliki.</string>
+    <string name="about_copyright">Copyright © %1$d DAM GBA</string>
+    <string name="about_copyright_owners">Dibangun oleh BANI ADAM &amp; Asisten AI Gemini</string>
+    <string name="about_all_rights">Hak cipta dilindungi.</string>
+
+    <!-- Toast / Snackbar messages -->
+    <string name="msg_imported_one">Berhasil mengimpor %1$s</string>
+    <string name="msg_imported_many">Berhasil mengimpor %1$d ROM GBA</string>
+    <string name="msg_import_failed">Gagal mengimpor ROM</string>
+    <string name="msg_folder_imported">Berhasil mengimpor %1$d ROM dari folder</string>
+    <string name="msg_folder_empty">Tidak ditemukan ROM .gba atau .zip di folder</string>
+    <string name="msg_folder_failed">Pemindaian folder gagal</string>
+    <string name="msg_removed_rom">%1$s dihapus</string>
+    <string name="msg_rom_read_error">File ROM tidak dapat dibaca.</string>
+    <string name="msg_console_reset">%1$s di-reset</string>
+    <string name="msg_state_saved">State disimpan ke Slot %1$d</string>
+    <string name="msg_state_empty">Slot %1$d masih kosong</string>
+    <string name="msg_state_loaded">State dimuat dari Slot %1$d</string>
+    <string name="msg_state_load_failed">Gagal memuat Slot %1$d</string>
+    <string name="msg_state_cleared">Slot %1$d dikosongkan</string>
+</resources>
