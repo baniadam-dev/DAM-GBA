@@ -103,6 +103,7 @@
     <string name="about_copyright">Copyright © %1$d DAM GBA</string>
     <string name="about_copyright_owners">Dibangun oleh BANI ADAM &amp; Asisten AI Gemini</string>
     <string name="about_all_rights">Hak cipta dilindungi.</string>
+    <string name="about_github_cd">Buka profil GitHub BANI ADAM</string>
 
     <!-- Toast / Snackbar messages -->
     <string name="msg_imported_one">Berhasil mengimpor %1$s</string>

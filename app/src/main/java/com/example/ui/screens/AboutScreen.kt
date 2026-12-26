@@ -1,6 +1,7 @@
 package com.example.ui.screens
 
 import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -13,6 +14,7 @@ import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
@@ -23,6 +25,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.automirrored.filled.OpenInNew
 import androidx.compose.material.icons.filled.AutoAwesome
 import androidx.compose.material.icons.filled.Copyright
 import androidx.compose.material.icons.filled.Gamepad
@@ -40,6 +43,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
@@ -52,9 +56,12 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -412,6 +419,11 @@ private fun FeatureHighlightRow(
 @Composable
 private fun CopyrightFooterCard(year: Int) {
   val colors = MaterialTheme.colorScheme
+  val uriHandler = LocalUriHandler.current
+  val githubUrl = stringResource(R.string.about_github_url)
+  val githubLabel = stringResource(R.string.about_github_label)
+  val githubCd = stringResource(R.string.about_github_cd)
+
   Card(
     shape = RoundedCornerShape(18.dp),
     colors = CardDefaults.cardColors(containerColor = colors.surfaceContainer),
@@ -459,6 +471,45 @@ private fun CopyrightFooterCard(year: Int) {
         color = colors.onSurfaceVariant,
         textAlign = TextAlign.Center,
       )
+
+      Spacer(modifier = Modifier.height(6.dp))
+      HorizontalDivider(color = colors.outline.copy(alpha = 0.45f))
+      Spacer(modifier = Modifier.height(6.dp))
+
+      Surface(
+        onClick = { runCatching { uriHandler.openUri(githubUrl) } },
+        shape = RoundedCornerShape(50),
+        color = colors.surface,
+        border = BorderStroke(1.dp, colors.outline),
+        modifier = Modifier
+          .heightIn(min = 48.dp)
+          .semantics { contentDescription = githubCd }
+          .testTag("about_github_link"),
+      ) {
+        Row(
+          modifier = Modifier.padding(horizontal = 16.dp, vertical = 10.dp),
+          verticalAlignment = Alignment.CenterVertically,
+          horizontalArrangement = Arrangement.spacedBy(10.dp),
+        ) {
+          Icon(
+            painter = painterResource(id = R.drawable.ic_github),
+            contentDescription = null,
+            tint = colors.onSurface,
+            modifier = Modifier.size(20.dp),
+          )
+          Text(
+            text = githubLabel,
+            style = MaterialTheme.typography.labelLarge,
+            color = colors.onSurface,
+          )
+          Icon(
+            imageVector = Icons.AutoMirrored.Filled.OpenInNew,
+            contentDescription = null,
+            tint = colors.primary,
+            modifier = Modifier.size(16.dp),
+          )
+        }
+      }
     }
   }
 }

@@ -103,6 +103,9 @@
     <string name="about_copyright">Copyright © %1$d DAM GBA</string>
     <string name="about_copyright_owners">Created by BANI ADAM &amp; Gemini AI Assistant</string>
     <string name="about_all_rights">All rights reserved.</string>
+    <string name="about_github_label" translatable="false">github.com/baniadam-dev</string>
+    <string name="about_github_url" translatable="false">https://github.com/baniadam-dev</string>
+    <string name="about_github_cd">Open BANI ADAM GitHub profile</string>
 
     <!-- Toast / Snackbar messages -->
     <string name="msg_imported_one">Imported %1$s</string>
